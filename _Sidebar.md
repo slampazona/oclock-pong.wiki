@@ -1,5 +1,5 @@
 - [Accueil](./Pong-c'est-super-g%C3%A9nial-!)
-- Livraison
+- [Livraison](./livraison)
   - [Github Actions](./github-actions)
   - [Procédure de compilation](./compilation)
 - [Accès à Swagger](./swagger)
