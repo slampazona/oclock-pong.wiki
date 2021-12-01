@@ -11,3 +11,5 @@ Pour la mettre à jour c'est pas très compliqué, il suffit de créer des annot
 
 Et c'est globalement tout, la doc se génèrera à chaque lancement de serveur.  
 Quand tu créé une nouvelle route, pense à vérifier qu'elle est fonctionnelle dans swagger :wink:
+
+Si t'a besoin d'info pour savoir quoi mettre dans les annotates, il te suffit d'aller voir la doc dans la section `component` notamment, [ça se passe ici](https://swagger.io/specification/#components-object)
