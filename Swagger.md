@@ -1,5 +1,7 @@
 # La doc de l'API
 
+![](https://github.com/slampazona/oclock-pong/blob/master/.assets/api_swagger.png)
+
 Et vui ! Il y a une doc pour l'api, elle est faite en swagger ! Tu peux y acceder en prod directement à l'adresse [http://adopteundev.fr:1331/api-docs/](http://adopteundev.fr:1331/api-docs/), et en dev à la même adresse forcément, mais en remplaçant le nom de domaine hein ?
 
 ## Le maintient de la doc
