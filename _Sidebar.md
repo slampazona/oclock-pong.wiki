@@ -3,3 +3,4 @@
   - [Github Actions](./github-actions)
   - [Procédure de compilation](./compilation)
 - [Accès à Swagger](./swagger)
+- [Validation des paramètres des routes](./Validation-des-paramètres)
