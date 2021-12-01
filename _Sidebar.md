@@ -1,5 +1,5 @@
 - [Accueil](./Pong-c'est-super-g%C3%A9nial-!)
-- [Livraison](./livraison)
+- [CD/CI](./cd%2Fci%0D%0A)
   - [Github Actions](./github-actions)
   - [Procédure de compilation](./compilation)
 - [Accès à Swagger](./swagger)
