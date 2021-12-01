@@ -1,5 +1,5 @@
 - [Accueil](https://github.com/slampazona/oclock-pong/wiki)
-- [CD/CI](./cd%2Fci%0D%0A)
+- [CD/CI](./cd-ci)
   - [Github Actions](./github-actions)
   - [Procédure de compilation](./compilation)
 - [Accès à Swagger](./swagger)
